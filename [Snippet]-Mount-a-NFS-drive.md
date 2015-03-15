@@ -1,6 +1,6 @@
 ### References:
 
- * [http://www.tldp.org/HOWTO/NFS-HOWTO/client.html](Setting up an NFS Client)
+ * [Setting up an NFS Client](http://www.tldp.org/HOWTO/NFS-HOWTO/client.html)
  * [Mounting WD My Cloud to Ubuntu 13.10 folder](http://www.blogs.digitalworlds.net/softwarenotes/?p=284)
  * [Setting up an NFS Server and Client on Debian Wheezy](https://www.howtoforge.com/install_nfs_server_and_client_on_debian_wheezy)
 
