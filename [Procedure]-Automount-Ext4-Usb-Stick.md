@@ -11,15 +11,15 @@
 
 ***
 
-#Step 0 – Prepare The Device
+### Step 0 – Prepare The Device
 
 MiniTool partition wizard is a free (for home use) partition manager that can format a partition as EXT2/3/4 from windows - http://www.partitionwizard.com
 
-#Step 1 – Plug In The Device
+### Step 1 – Plug In The Device
 
 The first step is to plug in your USB stick. If you are using a mouse and keyboard you will need a decent USB hub at this point. (e.g. the PiHub by Pimoroni).
 
-#Step 2 – Identify The Devices Unique ID
+### Step 2 – Identify The Devices Unique ID
 
 In order to find the unique reference (UUID) for your drive run the following command in the terminal :
 
@@ -43,7 +43,7 @@ The line will usually refer to “/sda” and in this example it is “sda1″. 
 
 You would need to repeat this step if you wanted to use a different device as the UUID would be different.
 
-#Step 3 – Create a Mount Point
+### Step 3 – Create a Mount Point
 
 A mount point is a directory that will point to the contents of your flash drive. Create a suitable folder :
 
@@ -61,7 +61,7 @@ sudo chown -R pi:pi /external
 
 You will only need to do this step once.
 
-#Step 4 – Manually Mount The Drive
+### Step 4 – Manually Mount The Drive
 
 To manually mount the drive use the following command :
 
@@ -74,7 +74,7 @@ This will mount the drive so that the ordinary Pi user can write to it. Omitting
 
 Now you can read, write and delete files using “/external” as a destination or source without needing to use sudo.
 
-#Step 5 – Auto Mount
+### Step 5 – Auto Mount
 
 When you restart your Pi your mounts will be lost and you will need to repeat Step 4. If you want your USB drive to be mounted when the system starts you can edit the fstab file :
 
@@ -113,7 +113,7 @@ sudo reboot
 
 Your USB drive should be auto-mounted and available as “/external”.
 
-#If the drive doesn't mount on reboot
+### If the drive doesn't mount on reboot
 According to the man page, mount -a mounts the entries in fstab sequentially, while adding the -F ('fork') option will mount them in parallell. It appears that the standard boot is using 'fork', presumably to reduce boot time, so I guess mounting (semi-)manually afterwards is the simplest way to regain control of the mount order.
 
 One option is to postpone mounting until after /etc/fstab has completed, this gives you full control over the mount order.
