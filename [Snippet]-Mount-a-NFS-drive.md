@@ -17,7 +17,9 @@
 `showmount -e 192.168.1.21` 
 
 ### Mounting a nfs folder to your local computer folder 
-`sudo mount -o rw,soft,intr,nfsvers=3 192.168.1.21:/media/wdmycloud/shares /shared`
+```
+sudo mount -o rw,soft,intr,nfsvers=3 192.168.1.21:/media/wdmycloud/shares /shared
+```
 
 ### Automatic mount
 
