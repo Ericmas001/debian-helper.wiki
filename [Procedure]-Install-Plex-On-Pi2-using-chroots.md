@@ -1,21 +1,21 @@
-#References
+###References:
 
 * [Cubox-i / Plex Wheezy](https://bitbucket.org/inkubux/cubox-i/wiki/edit/Plex%20Wheezy)
 * [SKIPPING CERTIFICATE CHECKS WITH WGET](https://redfern.me/skipping-certificate-checks-with-wget/)
 * [What's So Great About Sudoedit?](http://www.wingtiplabs.com/blog/posts/2013/03/13/sudoedit/)
 
-
 Using /external/hera
 
-### Install Plex Media Server into a chroot
 
-#### Setup the chroot environment
+# Install Plex Media Server into a chroot
+
+## Setup the chroot environment
 ```
 sudo apt-get install debootstrap
 sodu debootstrap --no-check-gpg --arch=armel wheezy /external/hera/chroots/wheezy-armel ftp://ftp.debian.org/debian/
 ```
 
-#### Setup bind mounts to make it easy 
+## Setup bind mounts to make it easy 
 
 In your main system add the following lines in your /etc/fstab
 
@@ -29,18 +29,20 @@ In your main system add the following lines in your /etc/fstab
 /dev/pts         /external/hera/chroots/wheezy-armel/dev/pts          none bind 0 0
 ```
 
-#### Mount your fiesystem
+## Mount your fiesystem
 ```
 sudo mount -a
 ```
 
-## Installing plex in your chroot
 
-### Go in your chroot
+
+# Installing plex in your chroot
+
+## Go in your chroot
 ```
 sudo chroot /external/hera/chroots/wheezy-armel/
 ```
-### Add chroot indication in prompt
+## Add chroot indication in prompt
 ```
 echo wheezyArmel > /etc/debian_chroot
 ```
@@ -50,23 +52,21 @@ exit
 sudo chroot /external/hera/chroots/wheezy-armel/
 ```
 
-### Correct the locales
+## Correct the locales
 ```
 apt-get install locales
 locale-gen en_US en_US.UTF-8 hu_HU hu_HU.UTF-8
 dpkg-reconfigure locales
 ```
 
-### Fix some ischroot issues
+## Fix some ischroot issues
 
 ```
 dpkg-divert --divert /usr/bin/ischroot.debianutils --rename /usr/bin/ischroot
 ln -s /bin/true /usr/bin/ischroot
 ```
 
-
-
-### Download and extract plex
+## Download and extract plex
 I did pick as a base the Drobo build which is compatible arm / armel architechture
 https://plex.tv/downloads
 
@@ -116,7 +116,7 @@ You should have access to your plex server at the following address
 http://<<Your IP Address>>:32400/web/index.html
 ```
 
-### Make plex startable from the host system
+## Make plex startable from the host system
 
 Go back to your host system (exit the chroot)
 ```
@@ -158,7 +158,7 @@ Now you should be able to start plex from the main host with the folowing comman
 sudo dchroot -c wheezyArmel -d /usr/local/bin/plexmediaserver --directory /
 ```
 
-### Make plex start seamlessly
+## Make plex start seamlessly
 
 Create a chroot "caller"
 
@@ -197,7 +197,9 @@ Now you should be able to seamlessly start plex from the main host
 plexmediaserver &
 ```
 
-## Auto start plex with your cubox-i
+
+
+# Auto start plex with your cubox-i
 
 Create an init.d script
 
@@ -288,7 +290,7 @@ sudo update-rc.d plexmediaserver defaults
 
 Reboot and voilà Plex should start automatically with your cubox.
 
-### ** If you have issues loading the plex interface, try to delete the cache folder **
+#### ** If you have issues loading the plex interface, try to delete the cache folder **
 ```
 sudo rm -rf "/opt/plex/Library/Application Support/*"
 ```
