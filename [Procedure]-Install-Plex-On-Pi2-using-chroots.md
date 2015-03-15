@@ -4,8 +4,12 @@
 * [SKIPPING CERTIFICATE CHECKS WITH WGET](https://redfern.me/skipping-certificate-checks-with-wget/)
 * [What's So Great About Sudoedit?](http://www.wingtiplabs.com/blog/posts/2013/03/13/sudoedit/)
 
-Using /external/hera
+### Required:
 
+ * Snippet: [Setup-sudoedit](https://github.com/Ericmas001/debian-helper/wiki/%5BSnippet%5D-Setup-sudoedit)
+ * Procedure: [Automount Ext4 from Usb Stick](https://github.com/Ericmas001/debian-helper/wiki/%5BProcedure%5D-Automount-Ext4-Usb-Stick)
+
+***
 
 # Install Plex Media Server into a chroot
 
