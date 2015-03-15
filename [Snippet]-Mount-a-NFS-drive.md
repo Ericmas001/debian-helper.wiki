@@ -10,16 +10,16 @@
 
 ***
 
-# Install nfs-common package 
+### Install nfs-common package 
 `sudo apt-get install nfs-common` 
 
-# Get avaliable folders for mounting 
+### Get avaliable folders for mounting 
 `showmount -e 192.168.1.21` 
 
-# Mounting a nfs folder to your local computer folder 
+### Mounting a nfs folder to your local computer folder 
 `sudo mount -o rw,soft,intr,nfsvers=3 192.168.1.21:/media/wdmycloud/shares /shared`
 
-# Automatic mount
+### Automatic mount
 
 `sudoedit /etc/fstab`
 
