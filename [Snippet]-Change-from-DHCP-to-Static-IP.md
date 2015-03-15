@@ -31,7 +31,7 @@ lo        Link encap:Local Loopback
 
 ```
 
-In this case, this is `eth0`.
+In this case, the interesting one is `eth0`.
 
 # Change from DHCP to Static IP
 
