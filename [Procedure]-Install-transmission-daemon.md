@@ -106,3 +106,15 @@ Note: rpc-password will automatically converted to hashstring on saving the file
     "utp-enabled": true
 }
 ```
+
+# Step 5 - Reload Transmission
+
+**Do not restart**, It overwrites the configuration file in that case
+
+`sudo service transmission-daemon reload` 
+
+# Step 6 - Test Transmission
+
+Open web browser and hit `http://your_raspberry_pi_IP:9091`
+
+Enter the user id and password you've configured, and voila!
