@@ -1,9 +1,9 @@
-#Reference:
+###References:
 
 * [How To Mount A USB Flash Disk On The Raspberry Pi](http://www.raspberrypi-spy.co.uk/2014/05/how-to-mount-a-usb-flash-disk-on-the-raspberry-pi/)
 * [How do I format a drive as EXT4 on Windows 7?](http://superuser.com/questions/424907/how-do-i-format-a-drive-as-ext4-on-windows-7)
- * [How can I specify the order in which filesystems are automatically mounted?](http://askubuntu.com/questions/40185/how-can-i-specify-the-order-in-which-filesystems-are-automatically-mounted)
- * [fstab issue: how to specify mount order?](http://ubuntuforums.org/showthread.php?t=2076613)
+* [How can I specify the order in which filesystems are automatically mounted?](http://askubuntu.com/questions/40185/how-can-i-specify-the-order-in-which-filesystems-are-automatically-mounted)
+* [fstab issue: how to specify mount order?](http://ubuntuforums.org/showthread.php?t=2076613)
 
 #Step 0 – Prepare The Device
 
