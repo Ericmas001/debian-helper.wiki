@@ -2,7 +2,6 @@
 
 * [Cubox-i / Plex Wheezy](https://bitbucket.org/inkubux/cubox-i/wiki/edit/Plex%20Wheezy)
 * [SKIPPING CERTIFICATE CHECKS WITH WGET](https://redfern.me/skipping-certificate-checks-with-wget/)
-* [What's So Great About Sudoedit?](http://www.wingtiplabs.com/blog/posts/2013/03/13/sudoedit/)
 
 ### Required:
 
