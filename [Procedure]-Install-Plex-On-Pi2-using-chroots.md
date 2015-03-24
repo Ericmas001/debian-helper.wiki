@@ -14,7 +14,7 @@
 ## Setup the chroot environment
 ```
 sudo apt-get install debootstrap
-sodu debootstrap --no-check-gpg --arch=armel wheezy /chroots/wheezy-armel ftp://ftp.debian.org/debian/
+sudo debootstrap --no-check-gpg --arch=armel wheezy /chroots/wheezy-armel ftp://ftp.debian.org/debian/
 ```
 
 ## Setup bind mounts to make it easy 
