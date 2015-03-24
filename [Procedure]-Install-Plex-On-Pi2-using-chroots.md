@@ -6,7 +6,6 @@
 ### Required:
 
  * Snippet: [Setup-sudoedit](https://github.com/Ericmas001/debian-helper/wiki/%5BSnippet%5D-Setup-sudoedit)
- * Procedure: [Automount Ext4 from Usb Stick](https://github.com/Ericmas001/debian-helper/wiki/%5BProcedure%5D-Automount-Ext4-Usb-Stick)
 
 ***
 
@@ -15,7 +14,7 @@
 ## Setup the chroot environment
 ```
 sudo apt-get install debootstrap
-sodu debootstrap --no-check-gpg --arch=armel wheezy /external/hera/chroots/wheezy-armel ftp://ftp.debian.org/debian/
+sodu debootstrap --no-check-gpg --arch=armel wheezy /chroots/wheezy-armel ftp://ftp.debian.org/debian/
 ```
 
 ## Setup bind mounts to make it easy 
@@ -24,12 +23,12 @@ In your main system add the following lines in your /etc/fstab
 
 ```
 # Chroot bind mounts
-/home            /external/hera/chroots/wheezy-armel/home            none bind 0 0
-/mnt             /external/hera/chroots/wheezy-armel/mnt             none bind 0 0
-/tmp             /external/hera/chroots/wheezy-armel/tmp             none bind 0 0
-/proc            /external/hera/chroots/wheezy-armel/proc            proc defaults 0 0
-/dev             /external/hera/chroots/wheezy-armel/dev             none bind 0 0
-/dev/pts         /external/hera/chroots/wheezy-armel/dev/pts          none bind 0 0
+/home            /chroots/wheezy-armel/home            none bind 0 0
+/mnt             /chroots/wheezy-armel/mnt             none bind 0 0
+/tmp             /chroots/wheezy-armel/tmp             none bind 0 0
+/proc            /chroots/wheezy-armel/proc            proc defaults 0 0
+/dev             /chroots/wheezy-armel/dev             none bind 0 0
+/dev/pts         /chroots/wheezy-armel/dev/pts          none bind 0 0
 ```
 
 ## Mount your fiesystem
@@ -43,7 +42,7 @@ sudo mount -a
 
 ## Go in your chroot
 ```
-sudo chroot /external/hera/chroots/wheezy-armel/
+sudo chroot /chroots/wheezy-armel/
 ```
 ## Add chroot indication in prompt
 ```
@@ -52,7 +51,7 @@ echo wheezyArmel > /etc/debian_chroot
 Exit and reenter in your chroot and your prompt will look like this: (wheezyArmel)root@cubox-i:
 ```
 exit
-sudo chroot /external/hera/chroots/wheezy-armel/
+sudo chroot /chroots/wheezy-armel/
 ```
 
 ## Correct the locales
@@ -139,7 +138,7 @@ sudoedit /etc/dchroot.conf
 and add
 ```
 # wheezyArmel chroot
-wheezyArmel /external/hera/chroots/wheezy-armel
+wheezyArmel /chroots/wheezy-armel
 ```
 
 edit /etc/schroot/schroot.conf 
@@ -152,7 +151,7 @@ and add
 [wheezy-armel]
 description=Contains the PLEX  program
 aliases=wheezyArmel
-directory=/external/hera/chroots/wheezy-armel
+directory=/chroots/wheezy-armel
 ```
 
 Now you should be able to start plex from the main host with the folowing command
